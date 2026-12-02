@@ -1,0 +1,47 @@
+{
+ "year": 2026,
+ "contributions": 251,
+ "commits": 236,
+ "public_repos": 18,
+ "featured": 7,
+ "repos_counted": 6,
+ "languages": [
+  [
+   "Python",
+   2268318
+  ],
+  [
+   "HTML",
+   1203307
+  ],
+  [
+   "TypeScript",
+   110089
+  ],
+  [
+   "Shell",
+   32510
+  ],
+  [
+   "Jupyter Notebook",
+   5412
+  ],
+  [
+   "CSS",
+   3721
+  ],
+  [
+   "Dockerfile",
+   1602
+  ],
+  [
+   "C#",
+   857
+  ],
+  [
+   "JavaScript",
+   559
+  ]
+ ],
+ "updated": "2026-12-02"
+}
