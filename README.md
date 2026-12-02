@@ -22,9 +22,9 @@ I build AI systems that have to work on messy real data. Right now that means **
 
 ### Tech I use
 
-**ML / AI:** PyTorch · Hugging Face Transformers · PEFT / LoRA · vision-language models · OCR / HTR · pyannote · Whisper · RAG · LangChain / LangGraph
-**Engineering:** Python · FastAPI · Docker · Linux / GPU servers · Kaggle / cloud GPUs · Git / CI · pytest
-**Data:** pandas · NumPy · Parquet · PostgreSQL · SQL Server
+- **ML / AI:** PyTorch · Hugging Face Transformers · PEFT / LoRA · vision-language models · OCR / HTR · pyannote · Whisper · RAG · LangChain / LangGraph
+- **Engineering:** Python · FastAPI · Docker · Linux / GPU servers · Kaggle / cloud GPUs · Git / CI · pytest
+- **Data:** pandas · NumPy · Parquet · PostgreSQL · SQL Server
 
 ### Elsewhere
 
